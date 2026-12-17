@@ -16,6 +16,8 @@ Ward-Beck Systems M625, 1978|11. Wiki page: [M625 on WBSps.ca](https://wardbecks
 
 **On the WBSps forum (2006|39 - 2014|47):** [13 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [19xx - M625 - DOC - wbsps - promo - mf6 mounting frame - back.jpg](MANUALS/19xx%20-%20M625%20-%20DOC%20-%20wbsps%20-%20promo%20-%20mf6%20mounting%20frame%20-%20back.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
